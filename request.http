@@ -1,0 +1,36 @@
+###
+GET http://localhost:4004/odata/v4/reg/student
+Contest-Type : application/json 
+
+###
+POST http://localhost:4004/odata/v4/reg/student
+Content-Type : application/json 
+
+{
+    "fname" : "Bruh",
+    "lname" : "XYZ",
+    "email" : "Chanakya@gmail.com",
+    "rollno" : "234",
+    "DOB" : "2003-01-01"
+}
+
+###
+GET http://localhost:4004/odata/v4/reg/teacher
+Content-Type : application/json
+
+###
+POST http://localhost:4004/odata/v4/reg/teacher
+Content-Type: application/json
+
+{
+    "teacher_fname" : "Vara",
+    "teacher_lname" : "Prasad",
+    "subject" : "Maths",
+    "DOB" : "1986-01-01"
+}
+
+###
+GET http://localhost:4004/odata/v4/reg/northWind(ShippersID = 2)
+Content-Type: application/json
+###
+
